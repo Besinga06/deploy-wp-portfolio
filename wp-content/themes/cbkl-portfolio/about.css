@@ -604,6 +604,18 @@
     margin-bottom: 30px;
 }
 
+.about-team-email {
+    margin: 18px 0 0;
+    color: inherit;
+    font-size: 14px;
+}
+
+.about-team-email a {
+    color: inherit;
+    font-weight: 700;
+    text-underline-offset: 3px;
+}
+
 /* SCROLL REVEAL */
 
 .reveal {

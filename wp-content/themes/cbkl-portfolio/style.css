@@ -60,6 +60,23 @@ a {
     font-weight: 600;
 }
 
+.main-navigation .dropdown-toggle {
+    display: block;
+    padding: 10px 0;
+    border: 0;
+    background: transparent;
+    color: #172B3A;
+    font: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.main-navigation .dropdown-toggle:hover,
+.main-navigation .dropdown-toggle:focus-visible {
+    color: #81978D;
+}
+
 .main-navigation a:hover {
     color: #81978D;
 }
@@ -415,15 +432,7 @@ a {
     color: #81978D;
 }
 
-/* Show Dropdown on Hover */
-
-.main-navigation .dropdown:hover > .dropdown-menu {
-    display: block;
-}
-
-/* Keyboard Accessibility */
-
-.main-navigation .dropdown:focus-within > .dropdown-menu {
+.main-navigation .dropdown.is-open > .dropdown-menu {
     display: block;
 }
 
@@ -460,7 +469,7 @@ a {
     z-index: 999;
 }
 
-.main-navigation .dropdown:hover > .dropdown-menu {
+.main-navigation .dropdown.is-open > .dropdown-menu {
     display: block;
 }
 
