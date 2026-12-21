@@ -1401,6 +1401,20 @@
     border-color: var(--kim-border);
 }
 
+.kimberly-skill-icon {
+    display: inline-flex;
+    width: 44px;
+    height: 44px;
+    margin-bottom: 16px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    background: var(--kim-primary);
+    color: var(--kim-white);
+    font-size: 25px;
+    line-height: 1;
+}
+
 .kimberly-skill-card::before {
     background: var(--kim-primary);
 }

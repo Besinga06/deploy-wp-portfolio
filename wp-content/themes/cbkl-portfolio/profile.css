@@ -396,35 +396,66 @@
 ========================================= */
 
 .cesar-skills {
-    padding: 100px 8%;
+    padding: 76px 6%;
     background: #FFFFFF;
 }
 
 .cesar-skills-grid {
-    max-width: 1050px;
+    max-width: 980px;
     margin: auto;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 22px;
+    gap: 18px;
 }
 
 .cesar-skill-card {
-    padding: 30px 25px;
+    min-height: 178px;
+    padding: 22px 22px;
     background: #F6F7F5;
     border-radius: 10px;
     border-bottom: 4px solid #81978D;
     transition: 0.3s ease;
 }
 
+.cesar-skill-logo,
+.cesar-skill-text-logo {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+    margin-bottom: 16px;
+}
+
+.cesar-skill-logo-pair {
+    min-height: 58px;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 0;
+}
+
+.cesar-skill-text-logo {
+    width: auto;
+    min-width: 42px;
+    padding: 0 7px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 7px;
+    background: #172B3A;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+}
+
 .cesar-skill-card:hover {
-    transform: translateY(-8px);
+    transform: translateY(-4px);
     box-shadow: 0 12px 30px rgba(23, 43, 58, 0.08);
 }
 
 .cesar-skill-card h3 {
     color: #172B3A;
-    font-size: 20px;
-    margin: 0 0 10px;
+    font-size: 18px;
+    margin: 0 0 7px;
 }
 
 .cesar-skill-card p {
@@ -439,20 +470,20 @@
 ========================================= */
 
 .cesar-projects {
-    padding: 100px 8%;
+    padding: 76px 6%;
     background: #F6F7F5;
 }
 
 .cesar-project-grid {
-    max-width: 900px;
+    max-width: 980px;
     margin: auto;
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 25px;
+    gap: 18px;
 }
 
 .cesar-project-card {
-    padding: 35px 30px;
+    padding: 26px 24px;
     background: #FFFFFF;
     border-radius: 10px;
     border: 1px solid #E5EAE7;
@@ -460,7 +491,7 @@
 }
 
 .cesar-project-card:hover {
-    transform: translateY(-7px);
+    transform: translateY(-4px);
     box-shadow: 0 15px 35px rgba(23, 43, 58, 0.08);
 }
 
